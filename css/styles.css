@@ -1,0 +1,239 @@
+/*ESTILOS GENERALES*/
+
+body {
+    margin:0;
+    background: #fffdf7;
+    font: #2b2925;
+    font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 1em;
+}
+
+header {
+    padding: 1%;
+    height: 15%;
+    background-color: #fef8e8;
+}
+
+#logo {
+    width: 10%;
+}
+
+#isotipo {
+    width:10%;
+    float: right;
+    padding-right: 2%;
+}
+/*ESTILOS BARRA DE FILTROS*/
+
+#filtros {
+  display: flex;
+  align-items: center; 
+  justify-content: flex-start;
+  gap: 0.5rem;             
+  background-color: #2b2925;
+  padding: 1% 1% 1% 4%;
+  height: 2.3em;
+}
+
+#filtros p {
+  margin: 0;               
+  color: #fffdf7;
+  font-weight: 200;
+}
+
+#filtros a {
+  display: flex;
+  text-decoration: none;
+}
+
+#top_ediciones, #top_antiguedad {
+    font-weight: 600 !important;
+}
+
+/*ESTILOS VISTA DE LIBROS - RESUMEN*/
+
+#contenedorLibros {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;   
+    align-items: flex-start;   
+    justify-content: center;
+    padding: 2%;   
+    gap: 2%;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    border-radius: 16px;                 
+}
+
+.vistaLibro {
+    width: 15%;
+    height: 500px;              
+    text-align: center;
+}
+
+.vistaLibro img {
+    width: 150px;    
+    height: 220px;      
+    object-fit: cover;  /*recorta la imagen*/
+    border-radius: 4px; 
+}
+
+h4 {
+    font-weight: 200;
+}
+
+.botones {
+  display: flex;
+  gap: 20px;       
+  justify-content: center; 
+  margin-top: 10px;
+}
+
+.botones img {
+  width: 40px;
+  height: 30px;
+  cursor: pointer;
+}
+
+/*ESTILOS DE ICONOS*/
+
+.material-symbols-outlined {
+      color: #333;
+}
+
+.material-symbols-outlined:hover {
+  color: #fcb73f;
+  cursor: pointer;
+}
+
+.material-symbols-outlined.filled {
+  color: rgb(174, 179, 174);
+}
+
+/*ESTILOS TOGGLES DE ORDENACION*/
+
+.toggle {
+  background: #eee;
+  width: 40px;
+  height: 20px;
+  padding: 5px;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+label {
+  width: 20px;
+  height: 20px;
+  background: #ccc;
+  display: flex;
+  cursor: pointer;
+  border-radius: 50px;
+  transition: all 0.25s ease 0s;
+}
+
+input {
+  display: none;
+}
+
+input:checked + label {
+  margin-left: 20px;
+  background: #fcb73f;
+}
+
+/*ESTILOS VISTA INDIVIDUAL*/
+
+#informacion {
+  width: 50%;
+  display: inline-block;  
+}
+
+#vistaLibro {
+  padding: 4%;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  gap:3em;
+}
+
+#iconos {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 1em;
+}
+
+#filtros span {
+  color: #eee;
+}
+
+/*ESTILOS DE OTROS TITULOS*/
+
+#otrosTitulos {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 2%;
+    justify-items: center;
+}
+
+#otrosTitulos h3 {
+  background-color: #333;
+  color:#eee;
+  font-weight: 300;
+  padding: 6px;
+  height: 60px;
+  width: 400px;
+  align-content: center;
+  text-align: center;
+}  
+
+.carrusel {
+    display: flex;
+    width: 90%;
+    overflow-x: auto;   /* scroll horizontal */
+    overflow-y: hidden; /* oculta scroll vertical */
+    gap: 15px;
+    padding: 10px 0;
+    justify-content: center;
+}
+
+.carrusel::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carrusel::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.cover-mini {
+    width: 100px;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 5px;
+}
+.tarjeta {
+    flex: 0 0 150px;
+    padding: 2%;
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+    height: 230px;
+    object-fit: cover;
+  }
+
+  .tarjeta p {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;     /* número máximo de líneas visibles */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 14px;
+    line-height: 1.2em;
+    max-height: 3.6em;         /* 3 líneas * 1.2em */
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="css/styles.css"/>
+        <title>Leer al sol</title>
+        <!--------ICONOS-------->
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+        <!--Cargar JQuery-->
+        <script type="module" src="js/jquery-3.7.1.js"></script>
+        <!--Cargar Ploty-->
+        <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    
+    </head>  
+
+    <body>
+        <header>
+            <img id="logo" src="img/logo.png"/>
+            <img id="isotipo" src="img/isotipo.png"/>
+        </header>
+
+        <main>
+            <div id="filtros">
+                <a href="index.html"><span class='material-symbols-outlined'>home</span><p>Volver al Inicio</p></a>
+            </div>
+
+            <div id="vistaLibro">
+            <div id="iconos">
+                <span class='material-symbols-outlined'>book_2</span>
+                <span class='material-symbols-outlined'>bookmark_add</span>
+                <span class='material-symbols-outlined'>favorite</span>
+            </div>
+
+            <img class="cover"/>
+            <div id="informacion">
+            </div>
+            </div>
+            
+            <div id="otrosTitulos">
+                <h3>Otros títulos del mismo autor ▼</h3>
+                <div class="carrusel">
+
+                </div>
+            </div>
+
+
+        </main>
+
+    <!--Cargar el JS principal-->
+    <script type="module" src="js/main.js"></script>
+    </body>
+
+</html>
